@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="CV de Pierre Legat, étudiant en BTS SIO SISR">
+    <title>
+      CV — Pierre Legat
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/main.js" defer>
+    </script>
+    <style>
+      .cv-main {
+      padding-block:70px 100px
+      }
+      .big-title {
+      font-size:clamp(48px,9vw,104px);
+      line-height:.98;
+      letter-spacing:-.08em;
+      margin:8px 0 20px
+      }
+      .summary {
+      max-width:700px;
+      color:var(--muted);
+      font-size:18px
+      }
+      .actions {
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      margin:28px 0 58px
+      }
+      .cv-button {
+      display:inline-block;
+      background:var(--text);
+      color:var(--bg);
+      padding:13px 18px;
+      font-weight:700
+      }
+      .cv-button.secondary {
+      background:transparent;
+      color:var(--text);
+      border:1px solid var(--line)
+      }
+      .cv-grid {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:52px
+      }
+      .block {
+      border-top:1px solid var(--line);
+      padding-top:18px;
+      margin-bottom:32px
+      }
+      .block h2 {
+      font:13px var(--font-mono);
+      letter-spacing:.1em;
+      text-transform:uppercase;
+      margin:0 0 20px
+      }
+      .entry {
+      margin:0 0 22px
+      }
+      .entry strong {
+      display:block;
+      font-size:17px
+      }
+      .entry small {
+      color:var(--muted);
+      display:block;
+      margin:3px 0 7px
+      }
+      .entry p {
+      margin:0;
+      color:var(--muted);
+      font-size:14px
+      }
+      .skills {
+      display:flex;
+      gap:9px;
+      flex-wrap:wrap
+      }
+      .skills span {
+      border:1px solid var(--line);
+      padding:7px 10px;
+      font-size:13px
+      }
+      @media(max-width:700px) {
+      .cv-grid {
+      grid-template-columns:1fr;
+      gap:0
+      }
+      .cv-main {
+      padding-block:55px 70px
+      }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">PL<span>.</span></a><button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a><a href="projets.html">Projets</a><a href="apropos.html">À propos</a><a href="veille.html">Veille</a><a class="active" href="cv.html">CV</a><a class="nav-contact" href="contact.html">Me contacter <span>↗</span></a>
+      </nav>
+      <button class="theme-toggle" aria-label="Changer de thème" title="Changer de thème">◐</button>
+    </header>
+    <main class="section-shell cv-main">
+      <p class="eyebrow">
+        PARCOURS / PIERRE LEGAT
+      </p>
+      <h1 class="big-title">
+        Mon <span class="accent">CV.</span>
+      </h1>
+      <p class="summary">
+        Etudiant en première année de BTS SIO, option Solutions d’Infrastructure, Systèmes et Réseaux (SISR). Je recherche un stage en administration systèmes, support, maintenance ou installation.
+      </p>
+      <div class="actions">
+        <a class="cv-button" href="CV_Pierre_Legat_Dampierre.pdf" download>Télécharger mon CV (PDF) ↓</a><a class="cv-button secondary" href="contact.html">Me contacter ↗</a>
+      </div>
+      <div class="cv-grid">
+        <div>
+          <section class="block">
+            <h2>
+              Formation
+            </h2>
+            <article class="entry">
+              <strong>BTS Services Informatiques aux Organisations · SISR</strong><small>En cours</small>
+              <p>
+                Première année, systèmes et réseaux.
+              </p>
+            </article>
+            <article class="entry">
+              <strong>Architecture · LOCI Tournai</strong><small>2024–2026</small>
+              <p>
+                Deux années d’études en architecture.
+              </p>
+            </article>
+            <article class="entry">
+              <strong>Lycée des Nerviens · Bavay</strong><small>2022–2024</small>
+              <p>
+                Première et terminale : mathématiques, physique et NSI.
+              </p>
+            </article>
+          </section>
+          <section class="block">
+            <h2>
+              Expérience
+            </h2>
+            <article class="entry">
+              <strong>Exploitation agricole familiale</strong><small>Activité régulière · 2021–présent</small>
+              <p>
+                Entretien, maçonnerie, peinture, maintenance mécanique et conduite d’engins.
+              </p>
+            </article>
+          </section>
+        </div>
+        <div>
+          <section class="block">
+            <h2>
+              Compétences techniques
+            </h2>
+            <div class="skills">
+              <span>Windows</span><span>Linux</span><span>IP</span><span>DHCP</span><span>Switching</span><span>Routing</span><span>Active Directory</span><span>Apache</span><span>Virtualisation</span>
+            </div>
+          </section>
+          <section class="block">
+            <h2>
+              Langues
+            </h2>
+            <article class="entry">
+              <strong>Anglais · B2</strong><small>Lu, écrit, parlé</small>
+            </article>
+            <article class="entry">
+              <strong>Espagnol · B2</strong><small>Lu, écrit, parlé</small>
+            </article>
+          </section>
+          <section class="block">
+            <h2>
+              À propos
+            </h2>
+            <article class="entry">
+              <p>
+                À l’écoute des utilisateurs et curieux de nouveaux environnements. Permis B et véhicule. Intérêts : sport, mécanique, bricolage et agriculture.
+              </p>
+            </article>
+          </section>
+          <section class="block">
+            <h2>
+              Stage recherché
+            </h2>
+            <article class="entry">
+              <strong>24 mai – 2 juillet 2027</strong><small>6 semaines · temps complet</small>
+              <p>
+                Administration systèmes, support, maintenance ou installation.
+              </p>
+            </article>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="brand" href="index.html">PL<span>.</span></a>
+        <p>
+          BTS SIO · option SISR
+        </p>
+        <a href="#top" class="back-top">RETOUR EN HAUT ↑</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 — PIERRE LEGAT</span>
+        <div>
+          <a href="mailto:pierre.legat@ltpdampierre.fr">EMAIL</a><a href="tel:+33782593804">TELEPHONE</a>
+        </div>
+        <span>FRANCE</span>
+      </div>
+    </footer>
+  </body>
+</html>
+

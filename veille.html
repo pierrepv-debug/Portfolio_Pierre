@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/main.js" defer>
+    </script>
+    <meta name="description" content="Veille de Pierre Legat : sécuriser les outils des agents IA avec MCP et OAuth.">
+    <title>
+      Veille — Sécuriser les outils des agents IA
+    </title>
+    <style>
+      .page {
+      padding-block:65px 100px
+      }
+      .label {
+      font:11px var(--font-mono);
+      letter-spacing:.1em;
+      color:var(--accent);
+      text-transform:uppercase
+      }
+      .title {
+      font-size:clamp(38px,7vw,78px);
+      line-height:1.04;
+      letter-spacing:-.07em;
+      margin:14px 0 20px;
+      max-width:980px
+      }
+      .intro {
+      font-size:19px;
+      color:var(--muted);
+      max-width:820px
+      }
+      .stamp {
+      font:11px var(--font-mono);
+      color:var(--muted);
+      margin:25px 0 50px
+      }
+      .timeline {
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+      margin:28px 0 65px
+      }
+      .era {
+      border-top:2px solid var(--accent);
+      padding:18px;
+      background:var(--surface)
+      }
+      .era h3 {
+      margin:0 0 12px
+      }
+      .era p {
+      color:var(--muted);
+      font-size:14px
+      }
+      .era strong {
+      color:var(--text)
+      }
+      .article {
+      max-width:850px
+      }
+      .article h2 {
+      font-size:30px;
+      letter-spacing:-.04em;
+      margin:42px 0 12px
+      }
+      .article p,.article li {
+      color:var(--muted);
+      font-size:16px
+      }
+      .article strong {
+      color:var(--text)
+      }
+      .callout {
+      border-left:3px solid var(--accent);
+      padding:16px 20px;
+      background:var(--surface);
+      margin:25px 0
+      }
+      .sources {
+      border-top:1px solid var(--line);
+      margin-top:55px;
+      padding-top:24px
+      }
+      .sources li {
+      margin:10px 0
+      }
+      .sources a {
+      color:var(--text);
+      text-decoration:underline;
+      text-decoration-color:var(--accent);
+      text-underline-offset:3px
+      }
+      @media(max-width:750px) {
+      .timeline {
+      grid-template-columns:1fr
+      }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Accueil">PL<span>.</span></a><button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a><a href="projets.html">Projets</a><a href="apropos.html">À propos</a><a href="veille.html">Veille</a><a href="cv.html">CV</a><a class="nav-contact" href="contact.html">Contact <span>↗</span></a>
+      </nav>
+      <button class="theme-toggle" aria-label="Activer le thème sombre" title="Activer le thème sombre" aria-pressed="false">◐</button>
+    </header>
+    <main class="section-shell page">
+      <p class="label">
+        VEILLE TECHNOLOGIQUE · IA & CYBERSÉCURITÉ
+      </p>
+      <h1 class="title">
+        MCP et OAuth :<br>sécuriser les outils des agents IA
+      </h1>
+      <p class="intro">
+        Un agent IA peut lire des fichiers, appeler une API ou déclencher une action. Le Model Context Protocol (MCP) standardise les connexions aux outils ; l’enjeu est de lui donner uniquement les accès nécessaires, tout en gardant le contrôle sur ses actions.
+      </p>
+      <p class="stamp">
+        ÉTAT DE LA VEILLE AU 10 DÉCEMBRE 2026 · SUJET EN ÉVOLUTION
+      </p>
+      <div class="timeline">
+        <section class="era">
+          <p class="label">
+            LE PASSÉ · 2024–2025
+          </p>
+          <h3>
+            Un protocole, puis l’authentification
+          </h3>
+          <p>
+            MCP est publié en novembre 2024 pour relier les applications d’IA à des outils et des sources de données. En mars 2025, la spécification ajoute le transport HTTP Streamable et un modèle d’autorisation fondé sur OAuth 2.1.
+          </p>
+        </section>
+        <section class="era">
+          <p class="label">
+            LE PRÉSENT · 2026
+          </p>
+          <h3>
+            Des contrôles pour les entreprises
+          </h3>
+          <p>
+            Les versions récentes renforcent la gestion des identités et des permissions. L’autorisation gérée par l’entreprise devient stable en juin ; la version de juillet poursuit le durcissement de l’authentification et fait évoluer le protocole vers un fonctionnement sans session obligatoire.
+          </p>
+        </section>
+        <section class="era">
+          <p class="label">
+            LE FUTUR · À SURVEILLER
+          </p>
+          <h3>
+            Des droits plus fins, vérifiables
+          </h3>
+          <p>
+            La prochaine étape sera de rendre les permissions compréhensibles et limitées à chaque action, d’auditer les appels d’outils et de mieux résister aux instructions malveillantes reçues par l’agent. Ce sont des pistes à suivre, pas des garanties déjà acquises.
+          </p>
+        </section>
+      </div>
+      <article class="article">
+        <h2>
+          Pourquoi c’est un sujet de cybersécurité
+        </h2>
+        <p>
+          Un agent ne se contente pas de répondre : selon les outils connectés, il peut agir sur des fichiers, des comptes ou des services. Une instruction cachée dans une page web ou un document peut tenter de détourner son objectif, puis l’amener à utiliser un outil de façon inattendue. OWASP classe notamment ce risque comme <strong>Agent Goal Hijack</strong> et le mauvais usage des outils comme un risque distinct.
+        </p>
+        <p>
+          MCP organise la communication entre l’application qui héberge l’agent et les serveurs qui exposent des outils. OAuth aide à identifier le client et à contrôler l’accès à un serveur. Il faut toutefois éviter de confondre « l’agent est authentifié » avec « chaque action est sans danger » : un jeton trop puissant peut transformer une erreur ou une injection de prompt en action réelle.
+        </p>
+        <h2>
+          Les protections à mettre en place
+        </h2>
+        <ul>
+          <li>
+            <strong>Moindre privilège :</strong> créer des identifiants séparés et accorder seulement les permissions indispensables.
+          </li>
+          <li>
+            <strong>Vérification côté serveur :</strong> contrôler le jeton, son destinataire, sa portée et l’autorisation pour chaque appel sensible.
+          </li>
+          <li>
+            <strong>Validation des actions :</strong> demander une confirmation humaine avant les actions difficiles à annuler, comme envoyer, supprimer ou modifier des données.
+          </li>
+          <li>
+            <strong>Journalisation :</strong> conserver qui a demandé l’action, quel outil a été appelé et quel résultat a été obtenu.
+          </li>
+          <li>
+            <strong>Tests d’injection :</strong> vérifier qu’un contenu externe ne peut pas faire changer l’objectif de l’agent ni contourner les permissions.
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>Mon analyse :</strong> MCP rend les connexions d’agents plus standardisées, mais la sécurité dépend encore de la façon dont les développeurs configurent les permissions, isolent les outils et contrôlent les actions. OAuth est une brique de contrôle d’accès ; ce n’est pas à lui seul un filtre contre les instructions malveillantes.
+        </div>
+        <h2>
+          Ce que je suivrai ensuite
+        </h2>
+        <p>
+          Je suivrai les évolutions de la spécification MCP, les recommandations d’OWASP sur les agents IA, et l’apparition de permissions par outil plus faciles à auditer. Un point concret à vérifier lors des prochaines mises à jour : les SDK et les serveurs MCP appliquent-ils réellement le moindre privilège et la confirmation humaine sur les actions sensibles ?
+        </p>
+        <section class="sources">
+          <h2>
+            Sources
+          </h2>
+          <ul>
+            <li>
+              <a href="https://blog.modelcontextprotocol.io/posts/mcp-turns-two/" target="_blank" rel="noreferrer">Model Context Protocol — Two Years of MCP Builders</a> : chronologie des versions depuis novembre 2024.
+            </li>
+            <li>
+              <a href="https://blog.modelcontextprotocol.io/posts/2026-07-28/" target="_blank" rel="noreferrer">MCP — The 2026-07-28 Specification</a> : changements de protocole et améliorations de l’autorisation.
+            </li>
+            <li>
+              <a href="https://blog.modelcontextprotocol.io/posts/enterprise-managed-auth/" target="_blank" rel="noreferrer">MCP — Enterprise-Managed Authorization</a> : extension stable annoncée en juin 2026.
+            </li>
+            <li>
+              <a href="https://genai.owasp.org/agentic-applications-2026/asi01-agent-goal-hijack/" target="_blank" rel="noreferrer">OWASP — ASI01: Agent Goal Hijack</a> : détournement d’objectif par des entrées manipulées.
+            </li>
+            <li>
+              <a href="https://genai.owasp.org/top-10-for-agentic-applications-2026/" target="_blank" rel="noreferrer">OWASP Top 10 for Agentic Applications 2026</a> : panorama des risques de sécurité des agents.
+            </li>
+          </ul>
+        </section>
+      </article>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="brand" href="index.html">PL<span>.</span></a>
+        <p>
+          Pierre Legat · BTS SIO, option SISR
+        </p>
+        <a href="#top" class="back-top">RETOUR EN HAUT ↑</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 — PIERRE LEGAT</span>
+        <div>
+          <a href="mailto:pierre.legat@ltpdampierre.fr">EMAIL</a><a href="tel:+33782593804">TÉLÉPHONE</a><a href="veille.html">VEILLE</a>
+        </div>
+        <span>FRANCE</span>
+      </div>
+    </footer>
+  </body>
+</html>
+

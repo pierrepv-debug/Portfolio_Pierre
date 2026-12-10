@@ -1,60 +1,121 @@
 <!DOCTYPE html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio personnel — présentez vos projets, vos compétences et votre parcours.">
-  <meta name="theme-color" content="#101014">
-  <title>Pierre Legat — Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <script src="assets/js/main.js" defer></script>
-</head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Accueil">PL<span>.</span></a>
-    <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
-    <nav class="main-nav" aria-label="Navigation principale">
-      <a class="active" href="index.html">Accueil</a>
-      <a href="projets.html">Projets</a>
-      <a href="apropos.html">À propos</a>
-      <a href="cv.html">CV</a>
-      <a class="nav-contact" href="contact.html">Me contacter <span>↗</span></a>
-    </nav>
-    <button class="theme-toggle" aria-label="Changer de thème" title="Changer de thème">◐</button>
-  </header>
-
-  <main>
-    <section class="hero section-shell">
-      <div class="hero-topline"><span class="eyebrow"><i class="status-dot"></i> DISPONIBLE POUR DE NOUVEAUX PROJETS</span><span class="mono muted">PORTFOLIO / 2026</span></div>
-      <div class="hero-content">
-        <p class="intro reveal"> Etudiant en <span class="accent">informatique</span></p>
-        <h1 class="hero-title reveal">BONJOUR, JE SUIS<br><span class="outline-text">PIERRE LEGAT</span><span class="accent">.</span></h1>
-        <div class="hero-bottom reveal">
-          <p class="hero-description">Etudiant en BTS Services Informatiques aux Organisations (SIO), option Solutions d’Infrastructure, Systèmes et Réseaux (SISR), passionné par l’informatique, les nouvelles technologies et les systèmes et réseaux. Curieux, motivé et désireux d’apprendre, je développe mes compétences à travers des projets concrets afin de concevoir, administrer et maintenir des infrastructures informatiques fiables et performantes.</p>
-          <a class="round-link" href="projets.html" aria-label="Découvrir mes projets">↓</a>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/main.js" defer>
+    </script>
+    <meta name="description" content="Portfolio de Pierre Legat, étudiant en BTS SIO SISR.">
+    <title>
+      Pierre Legat — Portfolio
+    </title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Accueil">PL<span>.</span></a><button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a><a href="projets.html">Projets</a><a href="apropos.html">À propos</a><a href="veille.html">Veille</a><a href="cv.html">CV</a><a class="nav-contact" href="contact.html">Contact <span>↗</span></a>
+      </nav>
+      <button class="theme-toggle" aria-label="Activer le thème sombre" title="Activer le thème sombre" aria-pressed="false">◐</button>
+    </header>
+    <main>
+      <section class="hero section-shell">
+        <div class="hero-topline">
+          <span class="eyebrow"><i class="status-dot"></i> EN PREMIÈRE ANNÉE DE BTS SIO</span><span class="mono muted">PORTFOLIO / 2026</span>
         </div>
+        <div class="hero-content">
+          <p class="intro hero-subtitle reveal">
+            Étudiant en <span class="accent">informatique</span>
+          </p>
+          <h1 class="hero-title reveal">
+            BONJOUR,<br>JE SUIS <span class="outline-text">PIERRE LEGAT</span><span class="accent">.</span>
+          </h1>
+          <div class="hero-bottom reveal">
+            <p class="hero-description">
+              Je découvre l’administration des systèmes et des réseaux en BTS SIO, option SISR. J’aime comprendre comment les choses fonctionnent et apprendre en pratiquant. Ce portfolio va grandir avec mes projets et mon parcours.
+            </p>
+            <a class="round-link" href="apropos.html" aria-label="En savoir plus sur mon parcours">↓</a>
+          </div>
+        </div>
+        <div class="hero-meta">
+          <span>01 — SYSTÈMES</span><span>02 — RÉSEAUX</span><span>03 — CYBERSÉCURITÉ</span>
+        </div>
+      </section>
+      <section class="section-shell section-pad">
+        <div class="section-heading">
+          <p class="eyebrow">
+            01 / MES CENTRES D’INTÉRÊT
+          </p>
+          <h2>
+            J’apprends,<br><span class="accent">je construis.</span>
+          </h2>
+          <p class="section-aside">
+            Un parcours qui commence, avec plein de choses à découvrir.
+          </p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <span class="service-number">01</span>
+            <div class="service-icon">
+              ⌘
+            </div>
+            <h3>
+              Systèmes & réseaux
+            </h3>
+            <p>
+              Windows, Linux et les bases des infrastructures informatiques.
+            </p>
+            <a href="apropos.html" class="text-link">Mon parcours ↗</a>
+          </article>
+          <article class="service-card">
+            <span class="service-number">02</span>
+            <div class="service-icon">
+              ◉
+            </div>
+            <h3>
+              Veille informatique
+            </h3>
+            <p>
+              Je suis les évolutions de l’IA et de sa cybersécurité.
+            </p>
+            <a href="veille.html" class="text-link">Lire ma veille ↗</a>
+          </article>
+          <article class="service-card">
+            <span class="service-number">03</span>
+            <div class="service-icon">
+              ✳
+            </div>
+            <h3>
+              Projets à venir
+            </h3>
+            <p>
+              La liste s’étoffera au fil de ma formation.
+            </p>
+            <a href="projets.html" class="text-link">Voir la page projets ↗</a>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="brand" href="index.html">PL<span>.</span></a>
+        <p>
+          Pierre Legat · BTS SIO, option SISR
+        </p>
+        <a href="#top" class="back-top">RETOUR EN HAUT ↑</a>
       </div>
-      <div class="hero-meta"><span>01 — CRÉATIVITÉ</span><span>02 — DÉVELOPPEMENT</span><span>03 — CURIOSITÉ</span></div>
-    </section>
-
-    <section class="section-shell section-pad">
-      <div class="section-heading reveal"><p class="eyebrow">01 / CE QUE JE FAIS</p><h2>compétences<br> <span class="accent"></span></h2><p class="section-aside">Réflexion, de technique et de sens du détail.</p></div>
-      <div class="services-grid">
-        <article class="service-card reveal"><span class="service-number">01</span><div class="service-icon">✳</div><h3>Design & identité</h3><p></p><a href="apropos.html" class="text-link">En savoir plus ↗</a></article>
-        <article class="service-card reveal"><span class="service-number">02</span><div class="service-icon">⌘</div><h3>Développement réseau</h3><p></p><a href="projets.html" class="text-link">Voir les projets ↗</a></article>
-        <article class="service-card reveal"><span class="service-number">03</span><div class="service-icon">◉</div><h3>Idées & stratégie</h3><p></p><a href="contact.html" class="text-link">Discutons-en ↗</a></article>
+      <div class="footer-bottom">
+        <span>© 2026 — PIERRE LEGAT</span>
+        <div>
+          <a href="mailto:pierre.legat@ltpdampierre.fr">EMAIL</a><a href="tel:+33782593804">TÉLÉPHONE</a><a href="veille.html">VEILLE</a>
+        </div>
+        <span>FRANCE</span>
       </div>
-    </section>
-
-
-
-    <section class="section-shell section-pad about-preview">
-    
-  </main>
-
-  <footer class="site-footer"><div class="footer-top"><a class="brand" href="index.html">PL<span>.</span></a><p>Message</p><a href="#top" class="back-top">RETOUR EN HAUT ↑</a></div><div class="footer-bottom"><span>© 2026 — LEGAT</span><div><a href="mailto:ton.email@exemple.fr">EMAIL</a><a href="#">LINKEDIN</a><a href="#">GITHUB</a></div><span>FRANCE · <span class="live-clock">09:41:00</span></span></div></footer>
-</body>
+    </footer>
+  </body>
 </html>
+

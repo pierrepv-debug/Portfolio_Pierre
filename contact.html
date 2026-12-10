@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contacter Pierre Legat">
+    <title>
+      Contact — Pierre Legat
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/main.js" defer>
+    </script>
+    <style>
+      .contact-main {
+      min-height:65vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      padding-block:70px
+      }
+      .big-title {
+      font-size:clamp(48px,9vw,108px);
+      line-height:.98;
+      letter-spacing:-.08em;
+      margin:8px 0 24px
+      }
+      .lead {
+      max-width:650px;
+      color:var(--muted);
+      font-size:18px
+      }
+      .rows {
+      margin-top:38px;
+      max-width:760px;
+      border-top:1px solid var(--line)
+      }
+      .row {
+      display:grid;
+      grid-template-columns:180px 1fr;
+      gap:20px;
+      padding:22px 0;
+      border-bottom:1px solid var(--line)
+      }
+      .row small {
+      font:10px var(--font-mono);
+      letter-spacing:.1em;
+      color:var(--muted);
+      text-transform:uppercase
+      }
+      .row a,.row strong {
+      font-size:clamp(17px,3vw,24px);
+      font-weight:700;
+      overflow-wrap:anywhere
+      }
+      .row a:hover {
+      color:var(--accent)
+      }
+      @media(max-width:600px) {
+      .row {
+      grid-template-columns:1fr;
+      gap:5px
+      }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">PL<span>.</span></a><button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a><a href="projets.html">Projets</a><a href="apropos.html">À propos</a><a href="veille.html">Veille</a><a href="cv.html">CV</a><a class="nav-contact active" href="contact.html">Me contacter <span>↗</span></a>
+      </nav>
+      <button class="theme-toggle" aria-label="Changer de thème" title="Changer de thème">◐</button>
+    </header>
+    <main class="section-shell contact-main">
+      <p class="eyebrow">
+        CONTACT / PIERRE LEGAT
+      </p>
+      <h1 class="big-title">
+        Vous pouvez<br><span class="accent">me contacter.</span>
+      </h1>
+      <p class="lead">
+        Etudiant en BTS Services Informatiques aux Organisations, option SISR. Je recherche un stage en administration systemes et reseaux. Vous pouvez me joindre directement :
+      </p>
+      <div class="rows">
+        <div class="row">
+          <small>E-mail</small><a href="mailto:pierre.legat@ltpdampierre.fr">pierre.legat@ltpdampierre.fr ↗</a>
+        </div>
+        <div class="row">
+          <small>Téléphone</small><a href="tel:+33782593804">+33 7 82 59 38 04 ↗</a>
+        </div>
+        <div class="row">
+          <small>Stage recherché</small><strong>24 mai – 2 juillet 2027 · 6 semaines</strong>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="brand" href="index.html">PL<span>.</span></a>
+        <p>
+          BTS SIO · option SISR
+        </p>
+        <a href="#top" class="back-top">RETOUR EN HAUT ↑</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 — PIERRE LEGAT</span>
+        <div>
+          <a href="mailto:pierre.legat@ltpdampierre.fr">EMAIL</a><a href="tel:+33782593804">TELEPHONE</a>
+        </div>
+        <span>FRANCE</span>
+      </div>
+    </footer>
+  </body>
+</html>
+
